@@ -1,0 +1,2827 @@
+{
+  "format_version": "1.0",
+  "source_file": "model_preview",
+  "model_source": "sketchup",
+  "sketchup_version": "{23.1.315}",
+  "total_definitions": 301,
+  "total_meshes": 52,
+  "total_layers": 19,
+  "layers": [
+    {
+      "name": "Layer0",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      }
+    },
+    {
+      "name": "ejes",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "name": "aberturas",
+      "color": {
+        "r": 0,
+        "g": 255,
+        "b": 255
+      }
+    },
+    {
+      "name": "0.10",
+      "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0
+      }
+    },
+    {
+      "name": "vereda",
+      "color": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      }
+    },
+    {
+      "name": "MOEBLES",
+      "color": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      }
+    },
+    {
+      "name": "muebles",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      }
+    },
+    {
+      "name": "proyeccion",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      }
+    },
+    {
+      "name": "0.15",
+      "color": {
+        "r": 0,
+        "g": 255,
+        "b": 255
+      }
+    },
+    {
+      "name": "liberria",
+      "color": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      }
+    },
+    {
+      "name": "PERFILES",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      }
+    },
+    {
+      "name": "2- Lejos",
+      "color": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      }
+    },
+    {
+      "name": "Muro",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      }
+    },
+    {
+      "name": "0.05",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 0
+      }
+    },
+    {
+      "name": "VG",
+      "color": {
+        "r": 173,
+        "g": 173,
+        "b": 173
+      }
+    },
+    {
+      "name": "a",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      }
+    },
+    {
+      "name": "0.00",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      }
+    },
+    {
+      "name": "estructurA",
+      "color": {
+        "r": 255,
+        "g": 127,
+        "b": 0
+      }
+    },
+    {
+      "name": "atras",
+      "color": {
+        "r": 255,
+        "g": 127,
+        "b": 127
+      }
+    }
+  ],
+  "layer_hidden": {
+    "Layer0": false,
+    "ejes": false,
+    "aberturas": false,
+    "0.10": false,
+    "vereda": false,
+    "MOEBLES": false,
+    "muebles": false,
+    "proyeccion": false,
+    "0.15": false,
+    "liberria": false,
+    "PERFILES": false,
+    "2- Lejos": false,
+    "Muro": false,
+    "0.05": false,
+    "VG": false,
+    "a": false,
+    "0.00": false,
+    "estructurA": false,
+    "atras": false
+  },
+  "materials": [
+    {
+      "name": "Heather_Hair2",
+      "color": {
+        "r": 160,
+        "g": 116,
+        "b": 44
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Shirt",
+      "color": {
+        "r": 48,
+        "g": 79,
+        "b": 73
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_PantShadow",
+      "color": {
+        "r": 42,
+        "g": 79,
+        "b": 119
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Band",
+      "color": {
+        "r": 140,
+        "g": 131,
+        "b": 120
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Stripe1",
+      "color": {
+        "r": 97,
+        "g": 112,
+        "b": 87
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Stripe2",
+      "color": {
+        "r": 153,
+        "g": 81,
+        "b": 114
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_ShirtShadow",
+      "color": {
+        "r": 43,
+        "g": 45,
+        "b": 34
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Hair",
+      "color": {
+        "r": 159,
+        "g": 115,
+        "b": 44
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Soles",
+      "color": {
+        "r": 30,
+        "g": 30,
+        "b": 30
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Jeans",
+      "color": {
+        "r": 86,
+        "g": 117,
+        "b": 147
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Hat",
+      "color": {
+        "r": 155,
+        "g": 148,
+        "b": 119
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Cuffs",
+      "color": {
+        "r": 111,
+        "g": 126,
+        "b": 137
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Shoes",
+      "color": {
+        "r": 107,
+        "g": 71,
+        "b": 67
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Brim",
+      "color": {
+        "r": 99,
+        "g": 68,
+        "b": 41
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Skin",
+      "color": {
+        "r": 229,
+        "g": 155,
+        "b": 121
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Lily_Dark",
+      "color": {
+        "r": 68,
+        "g": 42,
+        "b": 38
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Lily_Blonde",
+      "color": {
+        "r": 204,
+        "g": 166,
+        "b": 109
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Lily_Light",
+      "color": {
+        "r": 247,
+        "g": 247,
+        "b": 197
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Heather_Brim1",
+      "color": {
+        "r": 73,
+        "g": 50,
+        "b": 31
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "<auto>",
+      "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "<auto>1",
+      "color": {
+        "r": 0,
+        "g": 255,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "<auto>2",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "<auto>3",
+      "color": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "[Grass Light Green]",
+      "color": {
+        "r": 138,
+        "g": 158,
+        "b": 69
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Grass Light Green.jpg",
+        "x_scale": 35.9786509901,
+        "y_scale": 46.6875
+      }
+    },
+    {
+      "name": "<auto>4",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "<auto>5",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "[Wood Fence]",
+      "color": {
+        "r": 142,
+        "g": 67,
+        "b": 30
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood Fence.jpg",
+        "x_scale": 60.02475247525,
+        "y_scale": 60.625
+      }
+    },
+    {
+      "name": "[Fencing Metal Straight]",
+      "color": {
+        "r": 194,
+        "g": 195,
+        "b": 196
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Fencing_Metal_Straight.png",
+        "x_scale": 62.284182,
+        "y_scale": 48.0
+      }
+    },
+    {
+      "name": "[Wood Floor Dark]",
+      "color": {
+        "r": 153,
+        "g": 94,
+        "b": 42
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood_Floor_Dark.jpg",
+        "x_scale": 120.0,
+        "y_scale": 48.0
+      }
+    },
+    {
+      "name": "[Wood Floor]",
+      "color": {
+        "r": 155,
+        "g": 105,
+        "b": 61
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood_Floor.jpg",
+        "x_scale": 60.0,
+        "y_scale": 60.0
+      }
+    },
+    {
+      "name": "[Wood Cherry Original]",
+      "color": {
+        "r": 152,
+        "g": 86,
+        "b": 42
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood_Cherry_Original.jpg",
+        "x_scale": 72.0,
+        "y_scale": 72.0
+      }
+    },
+    {
+      "name": "[Wood Bamboo]",
+      "color": {
+        "r": 177,
+        "g": 105,
+        "b": 43
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood_Bamboo_Medium.jpg",
+        "x_scale": 24.0,
+        "y_scale": 24.0
+      }
+    },
+    {
+      "name": "[Wood Plywood Knots]",
+      "color": {
+        "r": 137,
+        "g": 122,
+        "b": 41
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood_Plywood_Knots.jpg",
+        "x_scale": 66.0,
+        "y_scale": 66.0
+      }
+    },
+    {
+      "name": "[Wood OSB]",
+      "color": {
+        "r": 240,
+        "g": 195,
+        "b": 122
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood_OSB.jpg",
+        "x_scale": 12.0,
+        "y_scale": 9.890625
+      }
+    },
+    {
+      "name": "[Wood Floor Parquet]",
+      "color": {
+        "r": 145,
+        "g": 89,
+        "b": 39
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood_Floor_Parquet.jpg",
+        "x_scale": 24.0,
+        "y_scale": 24.0
+      }
+    },
+    {
+      "name": "[Translucent Glass Gray]",
+      "color": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      },
+      "transparency": 0.5,
+      "colorized": false,
+      "colorize_type": 1
+    },
+    {
+      "name": "[Blacktop Old 01]",
+      "color": {
+        "r": 132,
+        "g": 136,
+        "b": 139
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Blacktop Old 01.jpg",
+        "x_scale": 24.0,
+        "y_scale": 24.0
+      }
+    },
+    {
+      "name": "[Blacktop New]",
+      "color": {
+        "r": 30,
+        "g": 30,
+        "b": 30
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Blacktop New.jpg",
+        "x_scale": 120.0,
+        "y_scale": 120.0
+      }
+    },
+    {
+      "name": "[Concrete Scored Jointless]",
+      "color": {
+        "r": 140,
+        "g": 133,
+        "b": 127
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 1,
+      "texture": {
+        "filename": "Concrete_Scored_Jointless.jpg",
+        "x_scale": 26.0,
+        "y_scale": 26.0
+      }
+    },
+    {
+      "name": "[Concrete Form 4x8]",
+      "color": {
+        "r": 167,
+        "g": 170,
+        "b": 168
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Concrete_Form_4x8.jpg",
+        "x_scale": 48.0,
+        "y_scale": 96.0
+      }
+    },
+    {
+      "name": "[Polished Concrete New]",
+      "color": {
+        "r": 200,
+        "g": 200,
+        "b": 203
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Polished Concrete New.jpg",
+        "x_scale": 60.0,
+        "y_scale": 60.0
+      }
+    },
+    {
+      "name": "[Resin Blue]",
+      "color": {
+        "r": 171,
+        "g": 210,
+        "b": 241
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Resin Blue.jpg",
+        "x_scale": 36.0,
+        "y_scale": 36.0
+      }
+    },
+    {
+      "name": "*",
+      "color": {
+        "r": 245,
+        "g": 235,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": true,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "C:/Users/lucia/Downloads/Rejilla metálica de lamas sobre transparencia.png",
+        "x_scale": 1181.1023622047244,
+        "y_scale": 1181.1023622047244
+      }
+    },
+    {
+      "name": "[Suede Green]",
+      "color": {
+        "r": 125,
+        "g": 126,
+        "b": 95
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Suede Green.jpg",
+        "x_scale": 84.0,
+        "y_scale": 84.0
+      }
+    },
+    {
+      "name": "[Mirror 01]",
+      "color": {
+        "r": 185,
+        "g": 185,
+        "b": 185
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Mirror_01.jpg",
+        "x_scale": 120.0,
+        "y_scale": 120.0
+      }
+    },
+    {
+      "name": "[Translucent Glass Corrugated]",
+      "color": {
+        "r": 141,
+        "g": 158,
+        "b": 145
+      },
+      "transparency": 0.8,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Translucent_Glass_Corrugated.jpg",
+        "x_scale": 12.0,
+        "y_scale": 12.0
+      }
+    },
+    {
+      "name": "[Translucent Resin Crush Gray]",
+      "color": {
+        "r": 184,
+        "g": 184,
+        "b": 184
+      },
+      "transparency": 0.8,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Translucent_Resin_Crush_Gray.jpg",
+        "x_scale": 12.0,
+        "y_scale": 12.0
+      }
+    },
+    {
+      "name": "[Translucent Glass Tinted]",
+      "color": {
+        "r": 8,
+        "g": 201,
+        "b": 241
+      },
+      "transparency": 0.48,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Translucent_Glass_Tinted.jpg",
+        "x_scale": 24.0,
+        "y_scale": 24.0
+      }
+    },
+    {
+      "name": "[Translucent Glass Gold]",
+      "color": {
+        "r": 255,
+        "g": 254,
+        "b": 26
+      },
+      "transparency": 0.6,
+      "colorized": true,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Translucent_Glass_Tinted.jpg",
+        "x_scale": 24.0,
+        "y_scale": 24.0
+      }
+    },
+    {
+      "name": "[Translucent Glass Dark Green]",
+      "color": {
+        "r": 62,
+        "g": 91,
+        "b": 5
+      },
+      "transparency": 0.5,
+      "colorized": false,
+      "colorize_type": 1
+    },
+    {
+      "name": "[Translucent Glass Sky Reflection]",
+      "color": {
+        "r": 126,
+        "g": 138,
+        "b": 183
+      },
+      "transparency": 0.52,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Translucent_Glass_Sky_Reflection_.jpg",
+        "x_scale": 72.0,
+        "y_scale": 72.0
+      }
+    },
+    {
+      "name": "[Mirror 02]",
+      "color": {
+        "r": 229,
+        "g": 229,
+        "b": 229
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Mirror_02.jpg",
+        "x_scale": 120.0,
+        "y_scale": 120.0
+      }
+    },
+    {
+      "name": "[Translucent Glass Safety]",
+      "color": {
+        "r": 204,
+        "g": 235,
+        "b": 244
+      },
+      "transparency": 0.5,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Translucent_Glass_Saftey.jpg",
+        "x_scale": 6.0,
+        "y_scale": 6.0
+      }
+    },
+    {
+      "name": "[Translucent Glass Block Dark]",
+      "color": {
+        "r": 122,
+        "g": 122,
+        "b": 119
+      },
+      "transparency": 0.8,
+      "colorized": true,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Translucent_Glass_Block_Dark.jpg",
+        "x_scale": 31.49606299212599,
+        "y_scale": 31.49606299212599
+      }
+    },
+    {
+      "name": "[Translucent Glass Block Dark]1",
+      "color": {
+        "r": 124,
+        "g": 124,
+        "b": 121
+      },
+      "transparency": 0.8,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Translucent_Glass_Block_Dark.jpg",
+        "x_scale": 18.0,
+        "y_scale": 18.0
+      }
+    },
+    {
+      "name": "<auto>6",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 0
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "<auto>7",
+      "color": {
+        "r": 147,
+        "g": 39,
+        "b": 143
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "[Groundcover River Rock 4 inch]",
+      "color": {
+        "r": 145,
+        "g": 126,
+        "b": 109
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Groundcover_RiverRock_4inch.jpg",
+        "x_scale": 24.0,
+        "y_scale": 24.0
+      }
+    },
+    {
+      "name": "[Concrete Block Retaining Gray]",
+      "color": {
+        "r": 121,
+        "g": 121,
+        "b": 121
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Concrete_Block_Retaining_Gray.jpg",
+        "x_scale": 24.0,
+        "y_scale": 12.0
+      }
+    },
+    {
+      "name": "[Asphalt New]",
+      "color": {
+        "r": 66,
+        "g": 59,
+        "b": 61
+      },
+      "transparency": 1.0,
+      "colorized": true,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Asphalt_New.jpg",
+        "x_scale": 12.0,
+        "y_scale": 12.0
+      }
+    },
+    {
+      "name": "[Blacktop Old 02]",
+      "color": {
+        "r": 143,
+        "g": 145,
+        "b": 145
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Blacktop Old 02.jpg",
+        "x_scale": 24.0,
+        "y_scale": 24.0
+      }
+    },
+    {
+      "name": "[Groundcover Sand Smooth]",
+      "color": {
+        "r": 181,
+        "g": 147,
+        "b": 100
+      },
+      "transparency": 1.0,
+      "colorized": true,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Groundcover_Sand_Smooth.jpg",
+        "x_scale": 18.0,
+        "y_scale": 18.0
+      }
+    },
+    {
+      "name": "[Concrete Stamped Ashlar]",
+      "color": {
+        "r": 61,
+        "g": 33,
+        "b": 31
+      },
+      "transparency": 1.0,
+      "colorized": true,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Concrete_Stamped_Ashlar.jpg",
+        "x_scale": 48.0,
+        "y_scale": 38.4
+      }
+    },
+    {
+      "name": "[Groundcover Sand Smooth]1",
+      "color": {
+        "r": 182,
+        "g": 148,
+        "b": 101
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Groundcover_Sand_Smooth.jpg",
+        "x_scale": 18.0,
+        "y_scale": 18.0
+      }
+    },
+    {
+      "name": "car_sports_11_US1",
+      "color": {
+        "r": 92,
+        "g": 91,
+        "b": 95
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "C:/Documents and Settings/Administrator/My Documents/Robert/max2skp/04 06 08/996_BOD.JPG",
+        "x_scale": 1.0,
+        "y_scale": 1.0
+      }
+    },
+    {
+      "name": "car_sports_1",
+      "color": {
+        "r": 92,
+        "g": 91,
+        "b": 95
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "C:/Documents and Settings/Administrator/My Documents/Robert/max2skp/04 06 08/996_BOD.JPG",
+        "x_scale": 1.0,
+        "y_scale": 1.0
+      }
+    },
+    {
+      "name": "car_sports_2",
+      "color": {
+        "r": 26,
+        "g": 26,
+        "b": 27
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "C:/Documents and Settings/Administrator/My Documents/Robert/max2skp/04 06 08/996_INT.JPG",
+        "x_scale": 1.0,
+        "y_scale": 1.0
+      }
+    },
+    {
+      "name": "car_sports_4",
+      "color": {
+        "r": 111,
+        "g": 94,
+        "b": 99
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "C:/Documents and Settings/Administrator/My Documents/Robert/max2skp/04 06 08/996_LIGH.JPG",
+        "x_scale": 1.0,
+        "y_scale": 1.0
+      }
+    },
+    {
+      "name": "car_sports_3",
+      "color": {
+        "r": 0,
+        "g": 0,
+        "b": 0
+      },
+      "transparency": 0.5,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "plates_us1",
+      "color": {
+        "r": 151,
+        "g": 162,
+        "b": 177
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "C:/Documents and Settings/Administrator/My Documents/Robert/max2skp/04 06 08/PLAT_US.JPG",
+        "x_scale": 1.0,
+        "y_scale": 1.0
+      }
+    },
+    {
+      "name": "car_sports_5",
+      "color": {
+        "r": 71,
+        "g": 70,
+        "b": 73
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "C:/Documents and Settings/Administrator/My Documents/Robert/max2skp/04 06 08/996_WH.JPG",
+        "x_scale": 1.0,
+        "y_scale": 1.0
+      }
+    },
+    {
+      "name": "<auto>8",
+      "color": {
+        "r": 173,
+        "g": 173,
+        "b": 173
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "<auto>9",
+      "color": {
+        "r": 255,
+        "g": 127,
+        "b": 0
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "<auto>10",
+      "color": {
+        "r": 255,
+        "g": 127,
+        "b": 127
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "[Wood Floor Light]",
+      "color": {
+        "r": 153,
+        "g": 84,
+        "b": 47
+      },
+      "transparency": 1.0,
+      "colorized": true,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood_Floor_Light.jpg",
+        "x_scale": 120.0,
+        "y_scale": 48.0
+      }
+    },
+    {
+      "name": "[Wood Lumber ButtJoined]",
+      "color": {
+        "r": 164,
+        "g": 152,
+        "b": 112
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood_Lumber_ButtJoined.jpg",
+        "x_scale": 60.0,
+        "y_scale": 30.0
+      }
+    },
+    {
+      "name": "[Wood Veneer 01]",
+      "color": {
+        "r": 120,
+        "g": 70,
+        "b": 37
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood 01.jpg",
+        "x_scale": 72.0,
+        "y_scale": 72.0
+      }
+    },
+    {
+      "name": "[Water Dark Blue]",
+      "color": {
+        "r": 21,
+        "g": 144,
+        "b": 187
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Water Dark Blue.jpg",
+        "x_scale": 72.0,
+        "y_scale": 40.464
+      }
+    },
+    {
+      "name": "[Metal Embossed]",
+      "color": {
+        "r": 144,
+        "g": 144,
+        "b": 144
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Metal_Embossed.jpg",
+        "x_scale": 4.0,
+        "y_scale": 4.0
+      }
+    },
+    {
+      "name": "[Metal Corrugated Shiny]",
+      "color": {
+        "r": 193,
+        "g": 193,
+        "b": 193
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Metal_Corrogated_Shiny.jpg",
+        "x_scale": 4.0,
+        "y_scale": 4.0
+      }
+    },
+    {
+      "name": "[Color M00]",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "[0066_Honeydew]",
+      "color": {
+        "r": 240,
+        "g": 255,
+        "b": 240
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "[0128_White]",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "[Wood Veneer 02]",
+      "color": {
+        "r": 190,
+        "g": 128,
+        "b": 91
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood 02.jpg",
+        "x_scale": 12.0,
+        "y_scale": 12.0
+      }
+    },
+    {
+      "name": "[Wood Floor Light]1",
+      "color": {
+        "r": 204,
+        "g": 118,
+        "b": 57
+      },
+      "transparency": 1.0,
+      "colorized": true,
+      "colorize_type": 0,
+      "texture": {
+        "filename": "Wood_Floor_Light.jpg",
+        "x_scale": 120.0,
+        "y_scale": 48.0
+      }
+    },
+    {
+      "name": "Layer_Layer0",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_ejes",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_aberturas",
+      "color": {
+        "r": 0,
+        "g": 255,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_0.10",
+      "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_vereda",
+      "color": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_MOEBLES",
+      "color": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_muebles",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_proyeccion",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_0.15",
+      "color": {
+        "r": 0,
+        "g": 255,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_liberria",
+      "color": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_PERFILES",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_2- Lejos",
+      "color": {
+        "r": 128,
+        "g": 128,
+        "b": 128
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_Muro",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_0.05",
+      "color": {
+        "r": 255,
+        "g": 255,
+        "b": 0
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_VG",
+      "color": {
+        "r": 173,
+        "g": 173,
+        "b": 173
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_a",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 255
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_0.00",
+      "color": {
+        "r": 255,
+        "g": 0,
+        "b": 0
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_estructurA",
+      "color": {
+        "r": 255,
+        "g": 127,
+        "b": 0
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    },
+    {
+      "name": "Layer_atras",
+      "color": {
+        "r": 255,
+        "g": 127,
+        "b": 127
+      },
+      "transparency": 1.0,
+      "colorized": false,
+      "colorize_type": 0
+    }
+  ],
+  "mesh_index": {
+    "mesh_0_ROOT__Grupo#4_Layer0_255_255_255_ds": {
+      "name": "Grupo#4",
+      "definition_name": "Grupo#4",
+      "layer": "Layer0",
+      "position_mm": [
+        114911.5,
+        9889.58,
+        0.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#4"
+    },
+    "mesh_1_ROOT__Grupo#4_Layer0_128_128_128_ds": {
+      "name": "Grupo#4",
+      "definition_name": "Grupo#4",
+      "layer": "Layer0",
+      "position_mm": [
+        114911.5,
+        9889.58,
+        0.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#4"
+    },
+    "mesh_2_ROOT__Grupo#4_Layer0_124_124_121_ss": {
+      "name": "Grupo#4",
+      "definition_name": "Grupo#4",
+      "layer": "Layer0",
+      "position_mm": [
+        114911.5,
+        9889.58,
+        0.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#4"
+    },
+    "mesh_3_ROOT__Grupo#4_Layer0_128_128_128_ss": {
+      "name": "Grupo#4",
+      "definition_name": "Grupo#4",
+      "layer": "Layer0",
+      "position_mm": [
+        114911.5,
+        9889.58,
+        0.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#4"
+    },
+    "mesh_4_ROOT__Grupo#4_Layer0_204_118_57_ss": {
+      "name": "Grupo#4",
+      "definition_name": "Grupo#4",
+      "layer": "Layer0",
+      "position_mm": [
+        114911.5,
+        9889.58,
+        0.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#4"
+    },
+    "mesh_5_ROOT__Grupo#4_Layer0_255_255_255_ss": {
+      "name": "Grupo#4",
+      "definition_name": "Grupo#4",
+      "layer": "Layer0",
+      "position_mm": [
+        114911.5,
+        9889.58,
+        0.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#4"
+    },
+    "mesh_6_ROOT__Grupo#40_Layer0_255_255_255_ds": {
+      "name": "Grupo#40",
+      "definition_name": "Grupo#40",
+      "layer": "Layer0",
+      "position_mm": [
+        114411.95,
+        8389.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40"
+    },
+    "mesh_7_ROOT__Grupo#40_Layer0_128_128_128_ss": {
+      "name": "Grupo#40",
+      "definition_name": "Grupo#40",
+      "layer": "Layer0",
+      "position_mm": [
+        114411.95,
+        8389.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40"
+    },
+    "mesh_8_ROOT__Grupo#40_Layer0_255_255_255_ss": {
+      "name": "Grupo#40",
+      "definition_name": "Grupo#40",
+      "layer": "Layer0",
+      "position_mm": [
+        114411.95,
+        8389.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40"
+    },
+    "mesh_9_ROOT__Grupo#40_Layer0_66_59_61_ss": {
+      "name": "Grupo#40",
+      "definition_name": "Grupo#40",
+      "layer": "Layer0",
+      "position_mm": [
+        114411.95,
+        8389.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40"
+    },
+    "mesh_10_ROOT__Grupo#40_Layer0_125_126_95_ss": {
+      "name": "Grupo#40",
+      "definition_name": "Grupo#40",
+      "layer": "Layer0",
+      "position_mm": [
+        114411.95,
+        8389.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40"
+    },
+    "mesh_11_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        125861.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_12_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        126361.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_13_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        127861.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_14_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        119611.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_15_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        138811.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_16_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        118611.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_17_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        140811.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_18_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        136811.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_19_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        149511.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_20_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        150511.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_21_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        129861.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_22_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        131361.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_23_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        119111.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_24_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        142311.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_25_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        140311.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_26_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        141811.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_27_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        130361.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_28_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        126861.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_29_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        149011.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_30_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        148511.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_31_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        137811.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_32_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        136311.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_33_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        139311.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_34_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        127361.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_35_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        141311.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_36_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        128361.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_37_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        137311.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_38_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        120111.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_39_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        132861.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_40_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        129361.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_41_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        142811.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_42_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        125361.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_43_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        138311.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_44_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        130861.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_45_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        132361.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_46_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        131861.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_47_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        139811.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_48_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        118111.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_49_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        143311.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_50_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        128861.95,
+        20789.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    },
+    "mesh_51_ROOT__Grupo#40__Grupo#39_Layer0": {
+      "name": "Grupo#39",
+      "definition_name": "Grupo#39",
+      "layer": "Layer0",
+      "position_mm": [
+        150011.95,
+        17639.58,
+        30.0
+      ],
+      "properties": {},
+      "attribute_dictionaries": {},
+      "path": "ROOT / Grupo#40 / Grupo#39"
+    }
+  },
+  "scene_hierarchy": {
+    "name": "ROOT",
+    "definition_name": "ROOT_MODEL",
+    "layer": "Layer0",
+    "position_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "properties": {},
+    "attribute_dictionaries": {},
+    "children": [
+      {
+        "name": "Grupo#4",
+        "definition_name": "Grupo#4",
+        "layer": "Layer0",
+        "position_mm": [
+          114911.5,
+          9889.58,
+          0.0
+        ],
+        "properties": {},
+        "attribute_dictionaries": {},
+        "children": []
+      },
+      {
+        "name": "Grupo#40",
+        "definition_name": "Grupo#40",
+        "layer": "Layer0",
+        "position_mm": [
+          114411.95,
+          8389.58,
+          30.0
+        ],
+        "properties": {},
+        "attribute_dictionaries": {},
+        "children": [
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              125861.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              126361.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              127861.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              119611.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              138811.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              118611.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              140811.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              136811.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              149511.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              150511.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              129861.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              131361.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              119111.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              142311.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              140311.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              141811.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              130361.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              126861.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              149011.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              148511.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              137811.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              136311.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              139311.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              127361.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              141311.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              128361.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              137311.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              120111.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              132861.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              129361.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              142811.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              125361.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              138311.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              130861.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              132361.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              131861.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              139811.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              118111.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              143311.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              128861.95,
+              20789.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          },
+          {
+            "name": "Grupo#39",
+            "definition_name": "Grupo#39",
+            "layer": "Layer0",
+            "position_mm": [
+              150011.95,
+              17639.58,
+              30.0
+            ],
+            "properties": {},
+            "attribute_dictionaries": {},
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}
